@@ -1,0 +1,25 @@
+import random
+print ("NUMBER GUESSING GAME" )
+print("RULES: YOU ENTER A NUMBER AND I, THE BOT WILL JUDGE IF YOU WILL GUESS MY 2 DIGIT NUMBER IN 10 TRIES")
+print("LET THE GAME BEGIN- YOUR TURN:")
+c=0 
+max_tries=10
+myno=random.randint(10,99)
+while c < max_tries:
+    num = int(input(f"Try {c + 1}/{max_tries} - Enter your guess: "))
+    c += 1
+    if num == myno:
+        print("CONGO YOU WIN")
+        break
+    else:
+        print("wrong guess")
+        if num > myno:
+            print("go a bit lower")
+        else:
+            print("go a bit higher")
+
+# 5. Game over message
+if num != myno:
+    print(f"Game over! The correct number was {myno}.")
+else:
+    print(f"YOU DID IT IN {c} TRIES!")      
