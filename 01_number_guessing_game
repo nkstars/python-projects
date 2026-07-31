@@ -1,3 +1,5 @@
+#this is a number guessing game which has a max of 10 tries to play from. enjoy!
+
 import random
 print ("NUMBER GUESSING GAME" )
 print("RULES: YOU ENTER A NUMBER AND I, THE BOT WILL JUDGE IF YOU WILL GUESS MY 2 DIGIT NUMBER IN 10 TRIES")
